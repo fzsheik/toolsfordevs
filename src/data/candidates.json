@@ -1,5 +1,23 @@
 [
   {
+    "id": "2127647342405054646",
+    "vendor": "codex",
+    "postId": "2127647342405054646",
+    "date": "2026-12-01",
+    "source": {
+      "label": "X post (via codex-reset.com)",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646"
+    },
+    "snippet": "Global reset tomorrow around 4pm PST. We're so back",
+    "via": "codex-reset.com",
+    "quote": {
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "via": "codex-reset.com"
+    },
+    "detectedAt": "2026-12-02T11:16:57.387Z",
+    "reviewed": false
+  },
+  {
     "id": "2119873095129550880",
     "vendor": "claude",
     "postId": "2119873095129550880",
