@@ -1709,5 +1709,299 @@
         "url": "https://claude-resets.com/"
       }
     ]
+  },
+  {
+    "id": "gemini-2026-05-21",
+    "vendor": "gemini",
+    "date": "2026-05-21",
+    "postId": "2057331857755422922",
+    "kind": "reset",
+    "title": "@_mohansolo announces a Codex usage limit reset",
+    "summary": "@_mohansolo posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@_mohansolo on X (primary)",
+        "url": "https://x.com/_mohansolo/status/2057331857755422922"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "gemini-2026-06-19",
+    "vendor": "gemini",
+    "date": "2026-06-19",
+    "postId": "2068054113104069058",
+    "kind": "reset",
+    "title": "@_mohansolo announces a Codex usage limit reset",
+    "summary": "@_mohansolo posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@_mohansolo on X (primary)",
+        "url": "https://x.com/_mohansolo/status/2068054113104069058"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "gemini-2026-07-21",
+    "vendor": "gemini",
+    "date": "2026-07-21",
+    "postId": "2079636156589994347",
+    "kind": "reset",
+    "title": "@_mohansolo announces a Codex usage limit reset",
+    "summary": "@_mohansolo posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@_mohansolo on X (primary)",
+        "url": "https://x.com/_mohansolo/status/2079636156589994347"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "gemini-2026-11-21",
+    "vendor": "gemini",
+    "date": "2026-11-21",
+    "postId": "2124070033534161407",
+    "kind": "reset",
+    "title": "@_mohansolo announces a Codex usage limit reset",
+    "summary": "@_mohansolo posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@_mohansolo on X (primary)",
+        "url": "https://x.com/_mohansolo/status/2124070033534161407"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-05-26",
+    "vendor": "grok",
+    "date": "2026-05-26",
+    "postId": "2059375342683636066",
+    "kind": "reset",
+    "title": "@SpaceXSI announces a Codex usage limit reset",
+    "summary": "@SpaceXSI posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@SpaceXSI on X (primary)",
+        "url": "https://x.com/SpaceXSI/status/2059375342683636066"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-06-04",
+    "vendor": "grok",
+    "date": "2026-06-04",
+    "postId": "2062580575123431500",
+    "kind": "reset",
+    "title": "@skcd42 announces a Codex usage limit reset",
+    "summary": "@skcd42 posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@skcd42 on X (primary)",
+        "url": "https://x.com/skcd42/status/2062580575123431500"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-07-08",
+    "vendor": "grok",
+    "date": "2026-07-08",
+    "postId": "2074915726155211036",
+    "kind": "reset",
+    "title": "@SpaceXSI announces a Codex usage limit reset",
+    "summary": "@SpaceXSI posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@SpaceXSI on X (primary)",
+        "url": "https://x.com/SpaceXSI/status/2074915726155211036"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-07-15",
+    "vendor": "grok",
+    "date": "2026-07-15",
+    "postId": "2077494535387828644",
+    "kind": "reset",
+    "title": "@SpaceXSI announces a Codex usage limit reset",
+    "summary": "@SpaceXSI posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@SpaceXSI on X (primary)",
+        "url": "https://x.com/SpaceXSI/status/2077494535387828644"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-08-13",
+    "vendor": "grok",
+    "date": "2026-08-13",
+    "postId": "2087959772909949375",
+    "kind": "reset",
+    "title": "@grok announces a Codex usage limit reset",
+    "summary": "@grok posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@grok on X (primary)",
+        "url": "https://x.com/grok/status/2087959772909949375"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-08-26",
+    "vendor": "grok",
+    "date": "2026-08-26",
+    "postId": "2092664183334846840",
+    "kind": "reset",
+    "title": "@bot announces a Codex usage limit reset",
+    "summary": "@bot posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@bot on X (primary)",
+        "url": "https://x.com/bot/status/2092664183334846840"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-09-01",
+    "vendor": "grok",
+    "date": "2026-09-01",
+    "postId": "2094813795742847123",
+    "kind": "reset",
+    "title": "@elonmusk announces a Codex usage limit reset",
+    "summary": "@elonmusk posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@elonmusk on X (primary)",
+        "url": "https://x.com/elonmusk/status/2094813795742847123"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-09-05",
+    "vendor": "grok",
+    "date": "2026-09-05",
+    "postId": "2096303514230423629",
+    "kind": "reset",
+    "title": "@bot announces a Codex usage limit reset",
+    "summary": "@bot posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@bot on X (primary)",
+        "url": "https://x.com/bot/status/2096303514230423629"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-10-02",
+    "vendor": "grok",
+    "date": "2026-10-02",
+    "postId": "2106083136002310193",
+    "kind": "reset",
+    "title": "@bot announces a Codex usage limit reset",
+    "summary": "@bot posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@bot on X (primary)",
+        "url": "https://x.com/bot/status/2106083136002310193"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "grok-2026-11-09",
+    "vendor": "grok",
+    "date": "2026-11-09",
+    "postId": "2119871982946971659",
+    "kind": "reset",
+    "title": "@bot announces a Codex usage limit reset",
+    "summary": "@bot posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@bot on X (primary)",
+        "url": "https://x.com/bot/status/2119871982946971659"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
   }
 ]

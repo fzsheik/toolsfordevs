@@ -1,5 +1,219 @@
 [
   {
+    "id": "2057656550286885284",
+    "vendor": "gemini",
+    "postId": "2057656550286885284",
+    "date": "2026-05-22",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2057656550286885284"
+    },
+    "snippet": "Yesterday, we 3x’d limits on Antigravity and are seeing you build so much more. One thing we heard was people are worried about hitting their weekly limits after a couple work sessions. To give you more runway, we’re 3x’ing the weekly…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2057910616153882949",
+    "vendor": "gemini",
+    "postId": "2057910616153882949",
+    "date": "2026-05-22",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2057910616153882949"
+    },
+    "snippet": "Thanks for all of the Antigravity feedback over the last couple of days, especially around the IDE. Our intention was never to remove the IDE support for developers, and we should have been clearer with that in the product from the…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2058740603563966758",
+    "vendor": "gemini",
+    "postId": "2058740603563966758",
+    "date": "2026-05-25",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2058740603563966758"
+    },
+    "snippet": "We heard concerns that Antigravity consumes many tokens for simple tasks now. So, we're adding Gemini 3.5 Flash (Low) as a way to optimize token usage for these tasks. In our internal testing, it generates around 45% fewer tokens than…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2061960989143441735",
+    "vendor": "gemini",
+    "postId": "2061960989143441735",
+    "date": "2026-06-02",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2061960989143441735"
+    },
+    "snippet": "We’ve rolled out a new version of Gemini 3.5 Flash in Antigravity that boasts much less and has higher endurance on harder tasks. Thanks for all of the feedback on the model. Keep it coming, we will act quickly across the stack to make the…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2065159034869830019",
+    "vendor": "gemini",
+    "postId": "2065159034869830019",
+    "date": "2026-06-11",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_anshulr/status/2065159034869830019"
+    },
+    "snippet": "We’ve heard your feedback and are launching a clearer, more detailed model quota usage dashboard. This can be found in the settings pane in the latest Antigravity 2.0 release. We are also resetting everyone’s weekly Gemini quotas (rolling…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2095568203799806235",
+    "vendor": "gemini",
+    "postId": "2095568203799806235",
+    "date": "2026-09-03",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2095568203799806235"
+    },
+    "snippet": "We’re resetting Gemini quotas on Antigravity. TPUs are melting with 3.8 Flash usage but we want you all to keep building!",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2100088051934601229",
+    "vendor": "gemini",
+    "postId": "2100088051934601229",
+    "date": "2026-09-16",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2100088051934601229"
+    },
+    "snippet": "Fixed, rolled out quota resets for everyone",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2111220356178751860",
+    "vendor": "gemini",
+    "postId": "2111220356178751860",
+    "date": "2026-10-16",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2111220356178751860"
+    },
+    "snippet": "Lots of excitement for Argon and Gemini this week on Antigravity. Resetting Argon and Gemini model quotas for everyone. Keep building through the weekend!",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2118855362518675720",
+    "vendor": "gemini",
+    "postId": "2118855362518675720",
+    "date": "2026-11-06",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2118855362518675720"
+    },
+    "snippet": "Resetting everyone’s Gemini and Argon quota on Antigravity. Lots of updates this week so want to make sure everyone can build for the weekend. Lots more to come next week!",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2121380918355234957",
+    "vendor": "gemini",
+    "postId": "2121380918355234957",
+    "date": "2026-11-13",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2121380918355234957"
+    },
+    "snippet": "To mark a week of relentless shipping, we’re resetting everyone’s Gemini quota on Antigravity! Go build something amazing with swarms 🚀",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2122836883877347836",
+    "vendor": "gemini",
+    "postId": "2122836883877347836",
+    "date": "2026-11-17",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2122836883877347836"
+    },
+    "snippet": "One more thing… In honor of Antigravity turning 1, we’re resetting quota for everyone across all models!",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2124960419429458207",
+    "vendor": "gemini",
+    "postId": "2124960419429458207",
+    "date": "2026-11-23",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2124960419429458207"
+    },
+    "snippet": "Resetting Gemini quotas for everyone on Antigravity because we’re upgrading models across tiers! Paid Pro users will now have access to Carbon and Hydrogen will be available to all users as promised! And as always, keep swarming with Neon 🚀",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2125851902009311306",
+    "vendor": "gemini",
+    "postId": "2125851902009311306",
+    "date": "2026-11-26",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2125851902009311306"
+    },
+    "snippet": "Resetting Gemini quota for all Antigravity users for Thanksgiving! We’re very thankful for all of our users ❤️ We’re growing very quickly and are working tirelessly to make sure you all have a great experience!",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2127648858826223888",
+    "vendor": "gemini",
+    "postId": "2127648858826223888",
+    "date": "2026-12-01",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2127648858826223888"
+    },
+    "snippet": "Resetting Gemini quota on AGY for all users 🚀 Some of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolidate capacity around the models you love…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-03T13:49:21.539Z",
+    "reviewed": false
+  },
+  {
+    "id": "2127987172976529572",
+    "vendor": "codex",
+    "postId": "2127987172976529572",
+    "date": "2026-12-02",
+    "source": {
+      "label": "X post (via codex-reset.com)",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    "snippet": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+    "via": "codex-reset.com",
+    "quote": {
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+      "via": "codex-reset.com"
+    },
+    "detectedAt": "2026-12-03T13:49:21.776Z",
+    "reviewed": false
+  },
+  {
     "id": "2127647342405054646",
     "vendor": "codex",
     "postId": "2127647342405054646",
