@@ -2003,5 +2003,118 @@
         "url": "https://claude-resets.com/"
       }
     ]
+  },
+  {
+    "id": "codex-2026-11-12",
+    "vendor": "codex",
+    "date": "2026-11-12",
+    "postId": "2120999993079451919",
+    "kind": "banked",
+    "title": "@thsottiaux grants a banked Codex reset",
+    "summary": "@thsottiaux posted about a banked Codex reset: a credit you redeem later, not an immediate flush of your limits. Read the linked post for who got it.",
+    "scope": "Banked reset credit (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@thsottiaux on X (primary)",
+        "url": "https://x.com/thsottiaux/status/2120999993079451919"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "codex-2026-11-24",
+    "vendor": "codex",
+    "date": "2026-11-24",
+    "postId": "2125299248782778588",
+    "kind": "banked",
+    "title": "@thsottiaux grants a banked Codex reset",
+    "summary": "@thsottiaux posted about a banked Codex reset: a credit you redeem later, not an immediate flush of your limits. Read the linked post for who got it.",
+    "scope": "Banked reset credit (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@thsottiaux on X (primary)",
+        "url": "https://x.com/thsottiaux/status/2125299248782778588"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ],
+    "quote": {
+      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
+      "via": "codex-reset.com"
+    }
+  },
+  {
+    "id": "codex-2026-11-26",
+    "vendor": "codex",
+    "date": "2026-11-26",
+    "postId": "2125853628250599730",
+    "kind": "banked",
+    "title": "@thsottiaux grants a banked Codex reset",
+    "summary": "@thsottiaux posted about a banked Codex reset: a credit you redeem later, not an immediate flush of your limits. Read the linked post for who got it.",
+    "scope": "Banked reset credit (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@thsottiaux on X (primary)",
+        "url": "https://x.com/thsottiaux/status/2125853628250599730"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ],
+    "quote": {
+      "text": "Banked reset is online",
+      "via": "codex-reset.com"
+    }
+  },
+  {
+    "id": "muse-2026-09-25",
+    "vendor": "muse",
+    "date": "2026-09-25",
+    "postId": "2103510926091817281",
+    "kind": "reset",
+    "title": "@pratanchandani announces a Codex usage limit reset",
+    "summary": "@pratanchandani posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@pratanchandani on X (primary)",
+        "url": "https://x.com/pratanchandani/status/2103510926091817281"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "muse-2026-10-15",
+    "vendor": "muse",
+    "date": "2026-10-15",
+    "postId": "2110798276932853945",
+    "kind": "reset",
+    "title": "@mjdouglas announces a Codex usage limit reset",
+    "summary": "@mjdouglas posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@mjdouglas on X (primary)",
+        "url": "https://x.com/mjdouglas/status/2110798276932853945"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
   }
 ]
