@@ -1,5 +1,16 @@
 [
   {
+    "id": "b2ecaa7b2345",
+    "vendor": "codex",
+    "source": {
+      "label": "Codex changelog",
+      "url": "https://learn.chatgpt.com/docs/changelog"
+    },
+    "snippet": "Use reported token usage for Guardian v2 soft resets",
+    "detectedAt": "2026-12-09T13:35:43.316Z",
+    "reviewed": false
+  },
+  {
     "id": "2115330127886463244",
     "vendor": "codex",
     "postId": "2115330127886463244",
