@@ -2116,5 +2116,26 @@
         "url": "https://claude-resets.com/"
       }
     ]
+  },
+  {
+    "id": "claude-2026-12-21",
+    "vendor": "claude",
+    "date": "2026-12-21",
+    "postId": "2135099285721289000",
+    "kind": "reset",
+    "title": "@ClaudeDevs announces a Claude usage limit reset",
+    "summary": "@ClaudeDevs posted that Claude usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@ClaudeDevs on X (primary)",
+        "url": "https://x.com/ClaudeDevs/status/2135099285721289000"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
   }
 ]
