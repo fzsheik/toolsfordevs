@@ -1,5 +1,33 @@
 [
   {
+    "id": "2056851041132696025",
+    "vendor": "codex",
+    "postId": "2056851041132696025",
+    "date": "2026-05-19",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/thsottiaux/status/2056851041132696025"
+    },
+    "snippet": "At some point I counted one like, so I went and did the thing. Enjoy your Codex usage. We had a few things to celebrate this week",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-25T16:30:13.976Z",
+    "reviewed": false
+  },
+  {
+    "id": "2134413765903069224",
+    "vendor": "codex",
+    "postId": "2134413765903069224",
+    "date": "2026-12-19",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224"
+    },
+    "snippet": "Back to 100%. What will you do this weekend?",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-25T16:30:13.976Z",
+    "reviewed": false
+  },
+  {
     "id": "2134162240869916889",
     "vendor": "codex",
     "postId": "2134162240869916889",

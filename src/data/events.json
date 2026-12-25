@@ -2137,5 +2137,114 @@
         "url": "https://claude-resets.com/"
       }
     ]
+  },
+  {
+    "id": "codex-2025-10-30",
+    "vendor": "codex",
+    "date": "2025-10-30",
+    "postId": "1983956896852988014",
+    "kind": "reset",
+    "title": "@OpenAIDevs announces a Codex usage limit reset",
+    "summary": "@OpenAIDevs posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@OpenAIDevs on X (primary)",
+        "url": "https://x.com/OpenAIDevs/status/1983956896852988014"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "codex-2025-11-02",
+    "vendor": "codex",
+    "date": "2025-11-02",
+    "postId": "1984793457949622761",
+    "kind": "reset",
+    "title": "@embirico announces a Codex usage limit reset",
+    "summary": "@embirico posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@embirico on X (primary)",
+        "url": "https://x.com/embirico/status/1984793457949622761"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "codex-2026-06-12",
+    "vendor": "codex",
+    "date": "2026-06-12",
+    "postId": "2065225362544726371",
+    "kind": "reset",
+    "title": "@OpenAI announces a Codex usage limit reset",
+    "summary": "@OpenAI posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@OpenAI on X (primary)",
+        "url": "https://x.com/OpenAI/status/2065225362544726371"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "codex-2026-09-09",
+    "vendor": "codex",
+    "date": "2026-09-09",
+    "postId": "2097752790177370535",
+    "kind": "banked",
+    "title": "@thsottiaux grants a banked Codex reset",
+    "summary": "@thsottiaux posted about a banked Codex reset: a credit you redeem later, not an immediate flush of your limits. Read the linked post for who got it.",
+    "scope": "Banked reset credit (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@thsottiaux on X (primary)",
+        "url": "https://x.com/thsottiaux/status/2097752790177370535"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "codex-2026-12-12",
+    "vendor": "codex",
+    "date": "2026-12-12",
+    "postId": "2131602423676641488",
+    "kind": "reset",
+    "title": "@thsottiaux announces a Codex usage limit reset",
+    "summary": "@thsottiaux posted that Codex usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@thsottiaux on X (primary)",
+        "url": "https://x.com/thsottiaux/status/2131602423676641488"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ],
+    "quote": {
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "via": "codex-reset.com"
+    }
   }
 ]
