@@ -1,5 +1,23 @@
 [
   {
+    "id": "2137685978311720999",
+    "vendor": "codex",
+    "postId": "2137685978311720999",
+    "date": "2026-12-28",
+    "source": {
+      "label": "X post (via codex-reset.com)",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999"
+    },
+    "snippet": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+    "via": "codex-reset.com",
+    "quote": {
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "via": "codex-reset.com"
+    },
+    "detectedAt": "2026-12-29T03:41:48.841Z",
+    "reviewed": false
+  },
+  {
     "id": "2136995950824673692",
     "vendor": "codex",
     "postId": "2136995950824673692",
