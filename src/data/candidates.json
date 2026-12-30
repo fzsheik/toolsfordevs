@@ -1,5 +1,61 @@
 [
   {
+    "id": "2136995593327456383",
+    "vendor": "codex",
+    "postId": "2136995593327456383",
+    "date": "2026-12-27",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/thsottiaux/status/2136995593327456383"
+    },
+    "snippet": "The second holiday reset, announced the day before. It was stuck for some users at first, then got through.",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-30T16:57:11.148Z",
+    "reviewed": false
+  },
+  {
+    "id": "2137338978378641753",
+    "vendor": "codex",
+    "postId": "2137338978378641753",
+    "date": "2026-12-28",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753"
+    },
+    "snippet": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-30T16:57:11.148Z",
+    "reviewed": false
+  },
+  {
+    "id": "2136233307503525904",
+    "vendor": "gemini",
+    "postId": "2136233307503525904",
+    "date": "2026-12-24",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2136233307503525904"
+    },
+    "snippet": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅 We’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. Resets should only be…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-30T16:57:11.148Z",
+    "reviewed": false
+  },
+  {
+    "id": "2137657618319728735",
+    "vendor": "gemini",
+    "postId": "2137657618319728735",
+    "date": "2026-12-28",
+    "source": {
+      "label": "X post (via claude-resets.com)",
+      "url": "https://x.com/_mohansolo/status/2137657618319728735"
+    },
+    "snippet": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time! Want to give you all one final push with Neon and Helium for the end of the year! Once again, very thankful to all our users for building with us…",
+    "via": "claude-resets.com",
+    "detectedAt": "2026-12-30T16:57:11.148Z",
+    "reviewed": false
+  },
+  {
     "id": "2138086935554113935",
     "vendor": "codex",
     "postId": "2138086935554113935",
