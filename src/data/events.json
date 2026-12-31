@@ -2246,5 +2246,47 @@
       "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
       "via": "codex-reset.com"
     }
+  },
+  {
+    "id": "claude-2025-12-23",
+    "vendor": "claude",
+    "date": "2025-12-23",
+    "postId": "2003558482931597413",
+    "kind": "reset",
+    "title": "@trq212 announces a Claude usage limit reset",
+    "summary": "@trq212 posted that Claude usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@trq212 on X (primary)",
+        "url": "https://x.com/trq212/status/2003558482931597413"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
+  },
+  {
+    "id": "claude-2026-02-27",
+    "vendor": "claude",
+    "date": "2026-02-27",
+    "postId": "2027232172810416493",
+    "kind": "reset",
+    "title": "@trq212 announces a Claude usage limit reset",
+    "summary": "@trq212 posted that Claude usage limits were reset. Read the linked post for the exact wording and which limits and plans were covered.",
+    "scope": "Usage limits (see post)",
+    "status": "reported",
+    "sources": [
+      {
+        "label": "@trq212 on X (primary)",
+        "url": "https://x.com/trq212/status/2027232172810416493"
+      },
+      {
+        "label": "Spotted via claude-resets.com",
+        "url": "https://claude-resets.com/"
+      }
+    ]
   }
 ]
